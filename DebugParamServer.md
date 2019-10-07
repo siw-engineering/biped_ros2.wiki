@@ -1,7 +1,7 @@
 
 # Debugging ros2_control_parameter_server
 1. Debug build the package `colcon build --cmake-args="-DCMAKE_BUILD_TYPE=DEBUG" --packages-select ros2_control_parameter_server`
-2. Use the following **launch.json**
+2. Use the following **launch.json**. The **launch.json** should be found in the **.vscode** folder. This launch file assumes that your **.vscode** folder is in `src/ros2_control_parameter_server/.vscode`
 ```json
 {
     // Use IntelliSense to learn about possible attributes.
