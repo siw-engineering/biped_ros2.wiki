@@ -17,7 +17,7 @@
 4. (Optional) Launch the parameter server
  ![step3](images/gazebo_debugging/step3.png)
 5. Set the necessary breakpoints in your plugin
-6. Spawn the robot with the plugin
+6. Spawn the robot containing the plugin (the plugin is declared in the urdf, so when spawning the urdf the plugin will be loaded as well)
  ![step4](images/gazebo_debugging/step4.png)
  7. End result
  ![result](images/gazebo_debugging/result.png)
