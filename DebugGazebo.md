@@ -4,8 +4,8 @@
 
 2. (Unsure) Install gazebo debug symbols `sudo apt install gazebo9-dbg`
 
-3. Build the gazebo plugins using debug configuration to generate debug symbols. See Step 1 of general debugging.
-
+3. Build the gazebo plugins using debug configuration to generate debug symbols. See Step 1 of general debugging. E.g.
+`colcon build --packages-select ros2_control_gazebo --cmake-args="-DCMAKE_BUILD_TYPE=DEBUG"`
 ## Steps
 
 1. Set up the configuration which attaches gdb to a gzserver process
