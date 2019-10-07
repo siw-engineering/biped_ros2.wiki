@@ -5,9 +5,6 @@
 3. Create launch configuration for debugging. Example below
 ```json
 {
-    // Use IntelliSense to learn about possible attributes.
-    // Hover to view descriptions of existing attributes.
-    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
     "version": "0.2.0",
     "configurations": [
         {
@@ -21,7 +18,7 @@
             "environment": [
                 {
                     "name": "LD_LIBRARY_PATH",
-                    "value": "/usr/lib/x86_64-linux-gnu/gazebo-9/plugins:/opt/ros/dashing/lib"
+                    "value": "/usr/lib/x86_64-linux-gnu/gazebo-9/plugins:/opt/ros/dashing/lib:${workspaceFolder}/../../install/controller_manager/lib/"
                 }
             ],
             "externalConsole": false,
@@ -38,4 +35,4 @@
 }
 ```
 4. Change the `"program"` argument to match your executable
-5. Add the paths of the libraries required by the executable to the linker path, which is the environment variable `LD_LIBRARY_PATH`. Paths are separated by a `:`
+5. Add the paths of the libraries required by the executable to the linker path, which is the environment variable `LD_LIBRARY_PATH`. These paths are basically the path to the folders containing the necessary `.so` files. Paths are separated by a `:`
