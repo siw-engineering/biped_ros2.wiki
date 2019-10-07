@@ -1,4 +1,5 @@
-# Debugging
+# Debugging (Overview)
+For examples, see [Gazebo debugging](DebugGazebo) or [Parameter server debugging](DebugParamServer)
 1. Build the project in debug mode (select specific packages using `--packages-select` if necessary)
     `colcon build --cmake-args="-DCMAKE_BUILD_TYPE=DEBUG"`
 2. Set breakpoints in VSCode by clicking to the left of the line number
@@ -36,12 +37,11 @@
 ```
 4. Change the `"program"` argument to match your executable
 5. Add the paths of the libraries required by the executable to the linker path, which is the environment variable `LD_LIBRARY_PATH`. These paths are basically the path to the folders containing the necessary `.so` files. Paths are separated by a `:`
-
-
+6. Run the debug configuration
 
 # Debugging Gazebo Plugins
 ## Prerequisites
-1. Disable linux kernel hardening by `echo 0 > /proc/sys/kernel/yama/ptrace_scope` or by modifying it in `/etc/sysctl.d/10-ptrace.conf`. See [here](https://stackoverflow.com/questions/19215177/how-to-solve-ptrace-operation-not-permitted-when-trying-to-attach-gdb-to-a-pro)
+1. Disable linux kernel hardening by `echo 0 > /proc/sys/kernel/yama/ptrace_scope` or by modifying it in `/etc/sysctl.d/10-ptrace.conf`. See [here](https://stackoverflow.com/questions/19215177/how-to-solve-ptrace-operation-not-permitted-when-trying-to-attach-gdb-to-a-pro) or [here](https://blog.mellenthin.de/archives/2010/10/18/gdb-attach-fails-with-ptrace-operation-not-permitted/#comment-141535)
 
 2. (Unsure) Install gazebo debug symbols `sudo apt install gazebo9-dbg`
 
