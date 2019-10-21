@@ -61,3 +61,8 @@ After basic movement is possible, we could then implement obstacle avoidance, lo
 
 # Current development stage
 Still at optimising training process
+
+# Other teams
+AFAIK
+    - A team in China doing localisation and image based object following
+    - A team in India doing voice recognition
