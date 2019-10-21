@@ -3,7 +3,7 @@
 ## Chan's vision
 To create a fully autonomous service robot capable of elderly care, be it conversation, simple tasks like retrieving items such as food, drinks, medication, etc. 
 
-## My vision
+## Poh's vision
 To create a robot capable of traversing almost any terrain, including slippery floors, uneven grounds, multi obstacles, etc. Looking at recent developments in reinforcement learning (RL), it seems possible for us to create such a robot using RL instead of traditional control methods.
 
 General idea is to have the simulation ready first such that we can determine the specifications necessary for the robot to move properly. Furthermore, the simulation could also be used to test alternative designs without the cost of manufacturing/purchasing new hardware.
