@@ -35,8 +35,11 @@ After basic movement is possible, we could then implement obstacle avoidance, lo
     - someone who just switched career from process engineer (almost completely unrelated field)
     - in training (python, software design principles, RL algorithms)
     - 3 months in
-3. Mohammed
-    - ? (I am sure you can tell me more than what i could write here initially)
+3. Ibrahim
+    -  Software Engineering
+          - C++, Python (ROS1)
+    -  Robotics product development experience
+    -  Computer Science Engineering (degree)
 4. Joann
     - similar to Frank, except from a different unrelated field (1 month in)
 5. Zi Pong
